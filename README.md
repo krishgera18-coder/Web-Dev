@@ -1,26 +1,18 @@
-# Week 1 HTML Portfolio
+# Responsive Student Portfolio — Week 1 & 2
 
-A simple, multi-section personal portfolio page built with HTML as part of a beginner web development assignment.
+A beginner portfolio website built with semantic HTML and responsive CSS.
 
-## What's included
-
+## Features
 - Header and navigation links
-- About section with an image and descriptive `alt` text
-- Skills list
-- Three project and practice entries
-- Contact form with name, email and message fields
-- Footer and back-to-top link
+- About section with an accessible profile illustration and descriptive alt text
+- Skills list and three project/practice cards
+- Contact form (front-end demonstration only; it does not send or store submissions)
+- Indigo, purple and teal colour palette
+- Google Fonts: DM Sans and Space Grotesk
+- Flexbox for navigation and skills; CSS Grid for project cards
+- Three project cards on desktop, stacked vertically below 700px
+- Hover and keyboard-focus states
+- Responsive breakpoints at 700px and 380px
 
-## Built with
-
-- HTML5
-
-This project intentionally uses HTML only. CSS styling and JavaScript functionality will be added as I continue learning web development.
-
-## How to view
-
-Download or clone this repository and open `index.html` in a web browser.
-
-## Note
-
-The contact form is a front-end example only. It does not send or store submissions. The Python practice entry is a planned collection, not a completed application.
+## Run locally
+Keep `index.html` and `style.css` in the same folder, then open `index.html` in a browser. Google Fonts need an internet connection; fallback fonts are included.
