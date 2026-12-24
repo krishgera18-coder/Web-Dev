@@ -1,24 +1,26 @@
-# Responsive Student Portfolio — Week 1 & 2
+# Krish Gera — Student Portfolio
 
-A beginner portfolio website built with semantic HTML and responsive CSS.
+A responsive personal portfolio website built with HTML and CSS.
+
+🌐 **[Open the live portfolio](https://krishgera18-coder.github.io/Web-Dev/)**
+
+## About
+I am a Computer Science Engineering student learning programming, problem-solving and web development.
+
+## Skills
+- C and C++
+- Python fundamentals
+- HTML and CSS
+- Object-Oriented Programming in Java
+- Git and GitHub
 
 ## Features
-- Header and navigation links
-- About section with an accessible profile illustration and descriptive alt text
-- Skills list and three project/practice cards
-- Contact form (front-end demonstration only; it does not send or store submissions)
-- Indigo, purple and teal colour palette
+- Responsive layout for desktop and mobile
+- Flexbox navigation and skills list
+- CSS Grid project cards
 - Google Fonts: DM Sans and Space Grotesk
-- Flexbox for navigation and skills; CSS Grid for project cards
-- Three project cards on desktop, stacked vertically below 700px
-- Hover and keyboard-focus states
-- Responsive breakpoints at 700px and 380px
+- Hover and keyboard-focus effects
+- Contact form UI (front-end demonstration only; it does not send or store messages)
 
 ## Run locally
-Keep `index.html` and `style.css` in the same folder, then open `index.html` in a browser. Google Fonts need an internet connection; fallback fonts are included.
-
-OR USE THIS LINK
-
-# My Portfolio Website
-
-🌐 **[Click here to view my live portfolio](https://krishgera18-coder.github.io/Web-Dev/)**
+Keep `index.html` and `style.css` in the same folder, then open `index.html` in a browser. Google Fonts require an internet connection; fallback fonts are included.
