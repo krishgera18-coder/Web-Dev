@@ -16,3 +16,9 @@ A beginner portfolio website built with semantic HTML and responsive CSS.
 
 ## Run locally
 Keep `index.html` and `style.css` in the same folder, then open `index.html` in a browser. Google Fonts need an internet connection; fallback fonts are included.
+
+OR USE THIS LINK
+
+# My Portfolio Website
+
+🌐 **[Click here to view my live portfolio](https://krishgera18-coder.github.io/Web-Dev/)**
