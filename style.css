@@ -29,7 +29,18 @@ header {
 }
 header h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; line-height: 1.2; }
 header h1 { margin: 0 0 .7rem; font-size: clamp(2rem, 5vw, 3.4rem); letter-spacing: -1.5px; }
-header > p { margin: 0 auto 1.7rem; color: #e0e7ff; font-size: 1.05rem; }
+header > p { margin: 0 auto .7rem; color: #e0e7ff; font-size: 1.05rem; }
+header .hero-tagline {
+    display: inline-block;
+    margin: .2rem auto .85rem;
+    padding: .3rem .85rem;
+    color: #e0e7ff;
+    border: 1px solid rgba(255,255,255,.28);
+    border-radius: 999px;
+    font-size: .82rem;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
 nav ul {
     display: flex;
     justify-content: center;
@@ -59,6 +70,15 @@ section {
     box-shadow: var(--shadow);
 }
 section h2 { margin: 0 0 1.2rem; font-size: 1.75rem; letter-spacing: -.5px; }
+section h2::after {
+    content: "";
+    display: block;
+    width: 42px;
+    height: 4px;
+    margin-top: .55rem;
+    background: var(--accent);
+    border-radius: 4px;
+}
 #about img {
     float: right;
     width: 112px;
