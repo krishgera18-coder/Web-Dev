@@ -148,3 +148,63 @@ footer a:hover { color: white; text-decoration: underline; }
     nav a { padding: .45rem .7rem; font-size: .9rem; }
     #about img { float: none; display: block; margin: 0 0 1rem; }
 }
+
+/* Week 3: JavaScript feature styles */
+.theme-toggle {
+    display: block;
+    margin: 0 0 1.5rem auto;
+    padding: .55rem .9rem;
+    color: white;
+    background: rgba(255,255,255,.16);
+    border: 1px solid rgba(255,255,255,.4);
+    border-radius: 999px;
+    font-size: .9rem;
+}
+.theme-toggle:hover, .theme-toggle:focus-visible {
+    background: rgba(255,255,255,.28);
+}
+.form-error {
+    display: block;
+    min-height: 1.2em;
+    margin-top: .25rem;
+    color: #dc2626;
+    font-weight: 600;
+}
+.form-status {
+    color: var(--primary-dark);
+    font-weight: 600;
+}
+#back-to-top {
+    position: fixed;
+    right: 1.25rem;
+    bottom: 1.25rem;
+    z-index: 10;
+    display: none;
+    width: 3rem;
+    height: 3rem;
+    padding: 0;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    box-shadow: 0 6px 18px rgba(0,0,0,.2);
+}
+#back-to-top.visible { display: block; }
+
+body.dark-mode {
+    --ink: #e5e7eb;
+    --muted: #aab4c5;
+    --paper: #111827;
+    --surface: #1f2937;
+    --line: #374151;
+    --primary: #6366f1;
+    --primary-dark: #a5b4fc;
+    --shadow: 0 14px 35px rgba(0,0,0,.22);
+}
+body.dark-mode #projects article { background: #273449; border-color: #374151; }
+body.dark-mode #skills li { color: #c7d2fe; background: #312e81; }
+body.dark-mode input, body.dark-mode textarea { color: var(--ink); background: #111827; border-color: #4b5563; }
+body.dark-mode .form-status { color: #5eead4; }
+body.dark-mode #about img { border-color: #374151; }
+
+@media (max-width: 700px) {
+    .theme-toggle { margin: 0 auto 1.25rem; }
+}
