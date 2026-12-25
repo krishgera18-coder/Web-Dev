@@ -6,9 +6,11 @@
     <meta name="description" content="Krish Gera's student portfolio with an introduction, skills, practice projects and contact form.">
     <title>Krish Gera | Student Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <header id="home">
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false">Switch to Dark Mode</button>
         <h1>Krish Gera</h1>
         <p class="hero-tagline">Computer Science Engineering Student</p>
         <p>Learning programming and exploring web development.</p>
@@ -62,28 +64,33 @@
 
         <section id="contact">
             <h2>Contact Me</h2>
-            <form>
+            <form id="contact-form" novalidate>
                 <p>
                     <label for="name">Name:</label><br>
                     <input type="text" id="name" name="name" autocomplete="name" required>
                 </p>
                 <p>
                     <label for="email">Email:</label><br>
-                    <input type="email" id="email" name="email" autocomplete="email" required>
+                    <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
+                    <small id="email-error" class="form-error" aria-live="polite"></small>
                 </p>
                 <p>
                     <label for="message">Message:</label><br>
                     <textarea id="message" name="message" rows="5" cols="30" required></textarea>
                 </p>
                 <button type="submit">Send Message</button>
+                <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
             </form>
             <p><small>This is a sample front-end form. It does not send or store messages.</small></p>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 Krish Gera. Built with HTML and CSS.</p>
+        <p>&copy; 2026 Krish Gera. Built with HTML, CSS and JavaScript.</p>
+        <p><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Adding_interactivity" target="_blank" rel="noopener noreferrer">MDN: JavaScript first steps</a></p>
         <p><a href="#home">Back to top</a></p>
     </footer>
+
+    <button type="button" id="back-to-top" aria-label="Back to top">↑</button>
 </body>
 </html>
